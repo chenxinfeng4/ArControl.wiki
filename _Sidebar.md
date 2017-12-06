@@ -1,0 +1,26 @@
+## Getting Started
+
+* [Brief View](https://github.com/chenxinfeng4/ArControl/wiki/Home)
+* [Install ArControl](https://github.com/chenxinfeng4/ArControl/wiki/Installation-Guide)
+
+
+## Construct PCB
+* [PCB Assemble](https://github.com/chenxinfeng4/ArControl/wiki/PCB_assemble)
+* [Shopping List](https://github.com/chenxinfeng4/ArControl/wiki/ArControl_shoppinglist)
+
+## Learn Software
+* Example task
+	* [Light_3 task] (https://github.com/chenxinfeng4/ArControl/wiki/Example_Light3)
+	* [Go/No-Go task] (https://github.com/chenxinfeng4/ArControl/wiki/Example_Go_NoGo)
+	* [Probabilistic Switching task] (https://github.com/chenxinfeng4/ArControl/wiki/Example_2AFPC)
+* [Skills](https://github.com/chenxinfeng4/ArControl/wiki/Skills)
+
+## Verification
+
+* [Technical Performance](https://github.com/chenxinfeng4/ArControl/wiki/Technique_Verify)
+* [Animal Experiments](https://github.com/chenxinfeng4/ArControl/wiki/Experiement_Verify)
+
+## Warn
+
+* [Solve Common Errors](https://github.com/chenxinfeng4/ArControl/wiki/Common_Errors)
+* [ArControl Limitation](https://github.com/chenxinfeng4/ArControl/wiki/Limitation)

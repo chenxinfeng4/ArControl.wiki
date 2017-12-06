@@ -1,63 +1,79 @@
-# ArControl PCB Assemble
-
-- Author: Xinfeng Chen (陈昕枫)
-
-- Email  : chenxinfeng@hust.edu.cn
-
-- ​Cite This:
-
-  > Xinfeng Chen, Haohong Li. 2017. ArControl: An Arduino-based comprehensive behavioral platform with real-time performance. (In Press)
-
-## 1. The Finished Product of PCB
-
----
-
-You're recommended to construct  the `ArControl_PCB/mainboard_V2` as below. You can use it to monitor **INs** and control **OUTs**  through the identical **Connecters**. 
-
-The **shopping list** , in `ArControl_ShoppingList`, is directly available in *China*.  Though it's cheap and easy, this type of **Electric Relay** ("Ingenex 1703D H3MB-052D") may be inaccessible outside *China*. Still, it could be replaced, such as "Kyoto Electric KF0602D DC-to-DC Solid State Relay" in Amazon.
-
-![demo1](./images/demo1.jpg)
-
-> Construction of the ArControl PCB (mainboard_V2).
+# Getting Started with ArControl
 
 
 
+![logo1](H:\git-tutorial.wiki\images\logo1.jpg)
 
+ArControl is a Arduino based digital signals control system. A special application for ArControl is to establish a **animal behavioral platform (as Skinner box)**, which control devices to deliver stimulation and monitor behavioral response. 
 
-## 2. Discriminate LEDs and Resistors
+## Features
 
----
+- [x] Comprehensive – it combines **software and hardware**, **behavioral task design and experimental data collection**.
+- [x] Inexpensive – neither dedicated nor expensive hardware is essential.
+- [x] General purpose - it’s applicable to **multiple behavioral tasks**.
+- [x] Easy to use – behavior task can be decomposed by the straightforward State Notation concept, and designed via a friendly GUI **without need to master script language**.
+- [x] Real-time performance – it has **high temporal resolution (<1ms)** and **free from the load of computer**.
 
-Be careful that the prints of LEDs and Resisitors are quite similar.
+## Brief View
 
-![demo2](./images/demo2.jpg)
+ArControl has provided software and hardware solution for a behavioral platform. 
 
-> The front view and the back view of PCB. The colored rect-lines are specified for LED or Resistor.
+![Figure1](H:\git-tutorial.wiki\images\Figure1.jpg)
 
+> **Diagram ArControl platform.**
 
+The ArControl Designer is the core application for the construction of the behavioral task.
 
+![Designer_View](H:\git-tutorial.wiki\images\Designer_View.jpg)
 
+> **ArControl Software - Designer**. Design a example behavioral task (Go/No-Go). 
 
-## 3. Server Board
+ The ArControl Designer is an application for running a behavioral task and recording data.![Recorder_View](H:\git-tutorial.wiki\images\Recorder_View.jpg)
 
----
+> **ArControl Software - Recorder**. 
 
-The Server Board, in `ArControl_PCB/serverboard`, is a simple hub that makes long connecting easier. However, since its function has been intergrated into the Main Board, the Server Board is not essential.
+A simple driver board is concise and powerful for a device control system.
 
-![demo3](./images/demo3.jpg)
+![hardware](H:\git-tutorial.wiki\images\hardware.jpg)
 
-> View of Server Board.
+> **Hardware equipment for ArControl.** A revised version of Figure 1B,C.
 
+It's appliable to multiple behavioral tasks.
 
+![Figure6-1](H:\git-tutorial.wiki\images\Figure5.jpg)
 
+> **ArControl is appliable to a Go/No-Go task.** The task is graphically programed without mastering any textual scripts. Data is collected by ArControl solely.
 
+![Figure6](H:\git-tutorial.wiki\images\Figure6-1.jpg)
 
-## 4. Device Connector
+> **ArControl is appliable to a probabilistic switching task.** The task is graphically programed with only a bit textual scripts. Data is collected by ArControl solely.
 
----
+## Requirements
 
-The input and output devices are marked as *IN 1-6* and *OUT 1-8*, where they are identically managed managed through ArControl Software and powered by the **Device Connectors**.
++ Windows 7/10
++ Arduino IDE
 
-![demo4](E:\ArControl_ReportCollection\ArControl_github_realse\Readme\images\demo4.jpg)
+## Next Step
 
-> Structure of Device Connector.
+Follow the Installation Guide to integrate ArControl Software suite to your project.
+
+Follow the PCB Assemble to make up the PCB for hardware constructure of behavorial platform. ArControl  can just work in a bare Arduino UNO, without the PCB. In that way, you can have a quick experience  and test of ArControl.
+
+Follow the Example Tasks to have a quick start.
+
+Follow the Software Guide to acquire detail knowledge about ArControl.
+
+See the Limitation and Warns about ArControl.
+
+## Contact
+
+Contact me on email chenxinfeng@hust.edu.cn . If you find an issure, open a ticked on it.
+
+## License
+
+Copyright (C) 2017, Huazhong University of Science and Technology.  GNU LGPL v2.1.
+
+## Cite This
+
+> Xinfeng Chen, Haohong Li. 2017. Frontiers. ArControl: An Arduino-based comprehensive behavioral platform with real-time performance. (In Press).
+
