@@ -10,9 +10,9 @@
 
 ## Learn Software
 * Example task
-	* [Light_3 task] (https://github.com/chenxinfeng4/ArControl/wiki/Example_Light3)
-	* [Go/No-Go task] (https://github.com/chenxinfeng4/ArControl/wiki/Example_Go_NoGo)
-	* [Probabilistic Switching task] (https://github.com/chenxinfeng4/ArControl/wiki/Example_2AFPC)
+	* [Light_3 task](https://github.com/chenxinfeng4/ArControl/wiki/Example_Light3)
+	* [Go/No-Go task](https://github.com/chenxinfeng4/ArControl/wiki/Example_Go_NoGo)
+	* [Probabilistic Switching task](https://github.com/chenxinfeng4/ArControl/wiki/Example_2AFPC)
 * [Skills](https://github.com/chenxinfeng4/ArControl/wiki/Skills)
 
 ## Verification

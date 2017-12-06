@@ -15,7 +15,7 @@ The recorded licking events were verified with gold standard (NI DAQ, sample rat
 
 You can find this task in demos.
 
-![Figure6](H:\git-tutorial.wiki\images\Figure5.jpg)
+![Figure6](https://raw.githubusercontent.com/wiki/chenxinfeng4/ArControl/images/Figure5.jpg)
 
 
 
@@ -27,4 +27,4 @@ This result was similar to previous research (Tai et al., 2012).
 
 You can find this task in demos.
 
-![Figure6](H:\git-tutorial.wiki\images\Figure6.jpg)
+![Figure6](https://raw.githubusercontent.com/wiki/chenxinfeng4/ArControl/images/Figure6.jpg)

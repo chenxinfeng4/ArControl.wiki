@@ -8,7 +8,7 @@ You're recommended to construct  the `ArControl_PCB/mainboard_V2` as below. You 
 
 The **shopping list** , in `ArControl_ShoppingList`, is directly available in *China*.  Though it's cheap and easy, this type of **Electric Relay** ("Ingenex 1703D H3MB-052D") may be inaccessible outside *China*. Still, it could be replaced, such as "Kyoto Electric KF0602D DC-to-DC Solid State Relay" in Amazon.
 
-![demo1](./images/demo1.jpg)
+![demo1](https://raw.githubusercontent.com/wiki/chenxinfeng4/ArControl/images/demo1.jpg)
 
 > Construction of the ArControl PCB (mainboard_V2).
 
@@ -22,7 +22,7 @@ The **shopping list** , in `ArControl_ShoppingList`, is directly available in *C
 
 Be careful that the prints of LEDs and Resisitors are quite similar.
 
-![demo2](./images/demo2.jpg)
+![demo2](https://raw.githubusercontent.com/wiki/chenxinfeng4/ArControl/images/demo2.jpg)
 
 > The front view and the back view of PCB. The colored rect-lines are specified for LED or Resistor.
 
@@ -36,7 +36,7 @@ Be careful that the prints of LEDs and Resisitors are quite similar.
 
 The Server Board, in `ArControl_PCB/serverboard`, is a simple hub that makes long connecting easier. However, since its function has been intergrated into the Main Board, the Server Board is not essential.
 
-![demo3](./images/demo3.jpg)
+![demo3](https://raw.githubusercontent.com/wiki/chenxinfeng4/ArControl/images/demo3.jpg)
 
 > View of Server Board.
 

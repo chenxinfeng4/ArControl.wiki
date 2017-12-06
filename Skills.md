@@ -6,7 +6,7 @@
 
 Avoid to use `0` as the value of parameter in `ArControl Designer`.
 
-![parameters 0](H:\git-tutorial.wiki\images\Parameter_0.png)
+![parameters 0](https://raw.githubusercontent.com/wiki/chenxinfeng4/ArControl/images/Parameter_0.png)
 
 
 
@@ -14,7 +14,7 @@ Avoid to use `0` as the value of parameter in `ArControl Designer`.
 
 Global Variables are defined in `Edit > Var Assignment`, dynamicly refreshed in `doVar` or `whenVar`, sharable among States, and practicable for parameter value replacement.
 
-![](H:\git-tutorial.wiki\images\Global_Var.png)
+![](https://raw.githubusercontent.com/wiki/chenxinfeng4/ArControl/images/Global_Var.png)
 
 ### How to: Choose language of ArControl
 
@@ -32,7 +32,7 @@ A task is commonly triggered by `ArControl Recorder > START` button. However, th
 
 A task is stopped typically from 1. `ArControl Recorder > STOP` button; 2. The task has finished its' schedule (terminates at`C0` or `CxS0`). In addition, you can set a **Timer-Stop** from the `ArControl Recorder > Timer window` .
 
-![Timer-Stop](H:\git-tutorial.wiki\images\Global_Var.png)
+![Timer-Stop](https://raw.githubusercontent.com/wiki/chenxinfeng4/ArControl/images/Global_Var.png)
 
 ### How to: Use Arduino IDE to run a task
 

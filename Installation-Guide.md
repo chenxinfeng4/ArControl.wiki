@@ -12,7 +12,7 @@ ArControl relays on Arduino-IDE. You should download the IDE from offical [site]
 
 - You are recommended to download the "Windows Installer" version.
 
-  ![Arduino logo](H:\git-tutorial.wiki\images\Arduino_Logo.jpg)
+  ![Arduino logo](https://raw.githubusercontent.com/wiki/chenxinfeng4/ArControl/images/Arduino_Logo.jpg)
 
 ### 2. Download and install ArControl
 
@@ -24,4 +24,4 @@ As for general purpose, the [**binary-release**](https://github.com/chenxinfeng4
 
 - Onlyif you want to compile source-code, you should download and install [Qt5.7](https://info.qt.io/download-qt-for-application-development). 
 
-![Qt_Logo](H:\git-tutorial.wiki\images\Qt_Logo.jpg)
+![Qt_Logo](https://raw.githubusercontent.com/wiki/chenxinfeng4/ArControl/images/Qt_Logo.jpg)
