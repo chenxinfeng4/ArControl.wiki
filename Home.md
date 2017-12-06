@@ -1,7 +1,3 @@
-# Getting Started with ArControl
-
-
-
 ![logo1](https://raw.githubusercontent.com/wiki/chenxinfeng4/ArControl/images/logo1.jpg)
 
 ArControl is a Arduino based digital signals control system. A special application for ArControl is to establish a **animal behavioral platform (as Skinner box)**, which control devices to deliver stimulation and monitor behavioral response. 
@@ -55,15 +51,17 @@ It's appliable to multiple behavioral tasks.
 
 ## Next Step
 
-Follow the Installation Guide to integrate ArControl Software suite to your project.
+Follow the [Installation ArControl](https://github.com/chenxinfeng4/ArControl/wiki/Installation-Guide) to integrate ArControl Software suite to your project.
 
-Follow the PCB Assemble to make up the PCB for hardware constructure of behavorial platform. ArControl  can just work in a bare Arduino UNO, without the PCB. In that way, you can have a quick experience  and test of ArControl.
+Follow the [PCB Assemble](https://github.com/chenxinfeng4/ArControl/wiki/PCB_assemble) to make up the PCB for hardware constructure of behavorial platform. ArControl  can just work in a bare Arduino UNO, without the PCB. In that way, you can have a quick experience  and test of ArControl.
 
-Follow the Example Tasks to have a quick start.
+Follow the [Example Tasks](https://github.com/chenxinfeng4/ArControl/wiki/Example_Light3) to have a quick start.
 
 Follow the Software Guide to acquire detail knowledge about ArControl.
 
-See the Limitation and Warns about ArControl.
+See the [Limitation and Warns](https://github.com/chenxinfeng4/ArControl/wiki/Limitation) about ArControl.
+
+See the solution for [Common Errors](https://github.com/chenxinfeng4/ArControl/wiki/Limitation) in software.
 
 ## Contact
 
@@ -75,5 +73,5 @@ Copyright (C) 2017, Huazhong University of Science and Technology.  GNU LGPL v2.
 
 ## Cite This
 
-> Xinfeng Chen, Haohong Li. 2017. Frontiers. ArControl: An Arduino-based comprehensive behavioral platform with real-time performance. (In Press).
++ Xinfeng Chen, Haohong Li. 2017. Frontiers. ArControl: An Arduino-based comprehensive behavioral platform with real-time performance. (In Press).
 

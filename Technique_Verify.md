@@ -1,7 +1,3 @@
-# Technical Performance Verificatios
-
----
-
 Platforms require high performance that allows them to accurately master input responses and output stimuluses. Both the time accuracy and the DAQ ability were tested on the ArControl. The results demonstrated that the ArControl had **the temporal resolution of less than 1 ms and could accurately record up to 200 Hz input signals**.
 
 

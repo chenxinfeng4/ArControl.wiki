@@ -1,7 +1,3 @@
-# Behavioral Experiments Verification
-
----
-
 Two common behavioral tasks on mice were used as verifications for the ArControl. All experimental data was acquired via the ArControl at Level 3, without any assistance from other DAQ devices. 
 The experiment results of these two distinctive behavioral tasks were consistent with previous research. The data collected from experiments were adequate for offline analyses.
 

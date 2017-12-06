@@ -1,5 +1,3 @@
-# Installation
-
 Installing the ArControl is just 2 steps. Firstly, download and install Arduino IDE. Then, unzip my software package, and run the `arcDesigner.exe`.
 
 

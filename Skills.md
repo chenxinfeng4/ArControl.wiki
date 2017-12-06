@@ -1,7 +1,3 @@
-# Skills for Software
-
----
-
 ### Avoid : Parameters value "`0`"-- special purposed
 
 Avoid to use `0` as the value of parameter in `ArControl Designer`.
@@ -37,3 +33,4 @@ A task is stopped typically from 1. `ArControl Recorder > STOP` button; 2. The t
 ### How to: Use Arduino IDE to run a task
 
 You can use the `ArControl Designer`, as well as `Arduino IDE` to run a task. Open the `Arduino IDE > Serial Monitor`, choose the `250,000 baund` and send the character `b`.
+![Letter-b](https://raw.githubusercontent.com/wiki/chenxinfeng4/ArControl/images/letter_b.png)

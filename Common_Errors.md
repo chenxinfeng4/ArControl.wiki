@@ -1,7 +1,3 @@
-# Solve Common Problems of ArControl Software
-
-------
-
 ### **Recorder Error**: Messages are Messy Coded when uploading a task.
 
 Arduino IDE should be configure as "English" language. Open `Arduino IDE > File > Perferences > Editor language`, choose `English (English)`.

@@ -1,7 +1,3 @@
-# The Go/No-Go task
-
----
-
 The schedule is illustrated as figure below. This demo has been embeded in release version, and can be found in `ArControl Designer> File > Open in > Go_NoGo`. 
 
 ![Go_NoGo schedule](https://raw.githubusercontent.com/wiki/chenxinfeng4/ArControl/images/Go_NoGo_task.jpg)

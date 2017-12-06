@@ -1,5 +1,3 @@
-# ArControl PCB Assemble
-
 ## 1. The Finished Product of PCB
 
 ---
@@ -50,6 +48,6 @@ The Server Board, in `ArControl_PCB/serverboard`, is a simple hub that makes lon
 
 The input and output devices are marked as *IN 1-6* and *OUT 1-8*, where they are identically managed managed through ArControl Software and powered by the **Device Connectors**.
 
-![demo4](.\images\demo4.jpg)
+![demo4](https://raw.githubusercontent.com/wiki/chenxinfeng4/ArControl/images/demo4.jpg)
 
 > Structure of Device Connector.

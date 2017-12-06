@@ -1,7 +1,3 @@
-## Your first task  -- "Light3"
-
-------
-
 ### Compose your first task  -- "Light3"
 
 It's nature that different choices lead to different results. It's our first task to follow this schedule (below).  Even a proficient programmer may take half an hour to implement such schedule by using native Arduino C++ langue. However, ArControl makes things easier. Through a user-friendly GUI, there is no need to

@@ -1,7 +1,3 @@
-# ArControl Limitation
-
----
-
 ## Limitation List
 
 1. Maximum memory size of a task is **20 States**.
