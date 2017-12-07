@@ -1,6 +1,6 @@
 The Arduino was limited in that the DAQ progress induced transient time-blocking. The ArControl had to compromise the executive ability with the completeness of the experimental data collection.  Detailed measurements of the their differences in performance can be seen in [Technical Performance](https://github.com/chenxinfeng4/ArControl/wiki/Technique_Verify).
 
-![Record_Level_data](E:\ArControl_ReportCollection\ArControl_github.wiki\images\Record_Level_data.jpg)
+![Record_Level_data](https://raw.githubusercontent.com/wiki/chenxinfeng4/ArControl/images/Record_Level_data.jpg)
 
 > **The differece among Record Levels.** Except data collection and execution efficiency, there is no differece among them.
 
@@ -10,7 +10,7 @@ The Arduino was limited in that the DAQ progress induced transient time-blocking
 
 There is 3 optional cases for Record Level (Level 1-3). You can configured it in the `ArControl Designer > Profile`.
 
-![Record_Level](E:\ArControl_ReportCollection\ArControl_github.wiki\images\Record_Level.jpg)
+![Record_Level](https://raw.githubusercontent.com/wiki/chenxinfeng4/ArControl/images/Record_Level.jpg)
 
 ## Level-1
 
