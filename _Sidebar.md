@@ -1,6 +1,6 @@
 ## Getting Started
-
-* [Brief View](https://github.com/chenxinfeng4/ArControl/wiki/Home)
+* [Home](https://github.com/chenxinfeng4/ArControl/wiki/Home)
+* [Brief View](https://github.com/chenxinfeng4/ArControl/wiki/Brief_View)
 * [Install ArControl](https://github.com/chenxinfeng4/ArControl/wiki/Installation_Guide)
 
 
