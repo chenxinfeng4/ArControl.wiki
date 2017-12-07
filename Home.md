@@ -21,10 +21,6 @@ ArControl is a Arduino based digital signals control system. A special applicati
 
 Contact me on email chenxinfeng@hust.edu.cn . If you find an issure, open a ticked on it.
 
-## License
-
-Copyright (C) 2017, Huazhong University of Science and Technology.  GNU LGPL v2.1.
-
 ## Cite This
 
 + Xinfeng Chen, Haohong Li. 2017. Frontiers. ArControl: An Arduino-based comprehensive behavioral platform with real-time performance. (In Press).
@@ -38,3 +34,7 @@ Copyright (C) 2017, Huazhong University of Science and Technology.  GNU LGPL v2.
 + Source-code download: https://github.com/chenxinfeng4/ArControl
 + Binary-release download: https://github.com/chenxinfeng4/ArControl/releases
 + PCB drafts download: https://github.com/chenxinfeng4/ArControl/releases
+
+### License
+
+Copyright (C) 2017, Huazhong University of Science and Technology.  GNU LGPL v2.1.
