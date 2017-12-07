@@ -15,6 +15,7 @@
 	* [Probabilistic Switching task](https://github.com/chenxinfeng4/ArControl/wiki/Example_2AFPC)
 * [Design Task](https://github.com/chenxinfeng4/ArControl/wiki/Principle_Task_Design)
 * [Record Levels](https://github.com/chenxinfeng4/ArControl/wiki/Record_Levels)
+* [Data File & Matlab](https://github.com/chenxinfeng4/ArControl/wiki/Data_File_and_Matlab)
 * [Skills](https://github.com/chenxinfeng4/ArControl/wiki/Skills)
 
 ## Verification

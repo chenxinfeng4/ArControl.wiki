@@ -28,7 +28,7 @@ A task is commonly triggered by `ArControl Recorder > START` button. However, th
 
 A task is stopped typically from 1. `ArControl Recorder > STOP` button; 2. The task has finished its' schedule (terminates at`C0` or `CxS0`). In addition, you can set a **Timer-Stop** from the `ArControl Recorder > Timer window` .
 
-![Timer-Stop](https://raw.githubusercontent.com/wiki/chenxinfeng4/ArControl/images/Global_Var.png)
+![Timer-Stop](https://raw.githubusercontent.com/wiki/chenxinfeng4/ArControl/images/Timer-Stop.png)
 
 ### How to: Use Arduino IDE to run a task
 
