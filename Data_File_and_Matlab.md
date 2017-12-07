@@ -10,7 +10,7 @@ Data files are located in `ARCONTROL_PATH/data/PROJECT_NAME/SUBJUECT_NAME/YYMMDD
 
 Take the figure below for example.  `chen` is the PROJECT_NAME. `subj_1` is the SUBJECT_NAME. `171007212558.txt` means 2017/10/07 21:25:58.
 
-![choose3_datapath](E:\ArControl_ReportCollection\ArControl_github.wiki\images\choose3_datapath.png)
+![choose3_datapath](https://raw.githubusercontent.com/wiki/chenxinfeng4/ArControl/images/choose3_datapath.png)
 
 > A demo data file in *ARCONTROL_PATH/data/chen/subj_1/171007212558.txt*.
 
