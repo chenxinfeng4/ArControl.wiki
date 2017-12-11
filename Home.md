@@ -4,6 +4,8 @@ ArControl is a Arduino based digital signals control system. A special applicati
 
 ## Features
 
+![Figure1](https://raw.githubusercontent.com/wiki/chenxinfeng4/ArControl/images/Figure1.jpg)
+
 - [x] Comprehensive – it combines **software and hardware**, **behavioral task design and experimental data collection**.
 - [x] Inexpensive – neither dedicated nor expensive hardware is essential.
 - [x] General purpose - it’s applicable to **multiple behavioral tasks**.
@@ -21,19 +23,25 @@ ArControl is a Arduino based digital signals control system. A special applicati
 
 Contact me on email chenxinfeng@hust.edu.cn . If you find an issure, open a ticked on it.
 
+## Downloads
+
++ [Arduino IDE](https://www.arduino.cc/en/Main/OldSoftwareReleases#previous):  Install it (*V1.6.11* is OK) before using ArControl.
+
+
++ [Binary-release](https://github.com/chenxinfeng4/ArControl/releases): Install software package for Windows 7/10.
++ [PCB drafts](https://github.com/chenxinfeng4/ArControl/releases) :  Connect ArControl to your instruments.
++ [Source-code](https://github.com/chenxinfeng4/ArControl) : Check out software source (Qt C++) code.
+
 ## Cite This
 
-+ Xinfeng Chen, Haohong Li. 2017. Frontiers. ArControl: An Arduino-based comprehensive behavioral platform with real-time performance. (In Press).
+Academic researchers using ArControl should cite our paper  [(Chen and Li, 2017)](https://www.frontiersin.org/articles/10.3389/fnbeh.2017.00244/full) in their works.
 
-## Reference codes
+- Chen, X., and Li, H. (2017). **ArControl**: An Arduino-Based Comprehensive Behavioral Platform with Real-Time Performance. Front. Behav. Neurosci. 11, 244. doi: 10.3389/fnbeh.2017.00244.
 
-+ QFirmata: https://github.com/firmata/protocol
-+ SCPP_ASSERT from Vladimir Kushnir
+## Reference Codes
 
-## Downloads
-+ Source-code download: https://github.com/chenxinfeng4/ArControl
-+ Binary-release download: https://github.com/chenxinfeng4/ArControl/releases
-+ PCB drafts download: https://github.com/chenxinfeng4/ArControl/releases
+- [QFirmata](https://github.com/firmata/protocol)
+- SCPP_ASSERT from Vladimir Kushnir
 
 ### License
 
