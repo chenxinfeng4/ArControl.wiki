@@ -6,7 +6,7 @@
 
 [购买链接](https://item.jd.com/10223929883.html#crumb-wrap)
 
-![ArduinoUNO](https://raw.githubusercontent.com/wiki/chenxinfeng4/ArControl/images//ArduinoUNO.png)
+![ArduinoUNO](https://raw.githubusercontent.com/wiki/chenxinfeng4/ArControl/images/ArduinoUNO.png)
 
 说明:  ArControl的核心器件。请购买 UNO(R3), 其它Arduino暂时不适配。请注意购买 USB线。
 
@@ -84,8 +84,7 @@
 
 ![SMD_Res](https://raw.githubusercontent.com/wiki/chenxinfeng4/ArControl/images/SMD_Res.png)
 
-说明: 位于PCB主板上
-
+说明: 位于PCB主板上。 500-1000欧姆均可
 
 
 ## 拨动开关
@@ -99,7 +98,13 @@
 [购买链接](https://item.taobao.com/item.htm?spm=a1z09.2.0.0.GQOEib&id=535741746982&_u=7mpjlcl0e60)
 
 ![Relay](https://raw.githubusercontent.com/wiki/chenxinfeng4/ArControl/images/Relay.png)
+
 说明:  位于PCB主板上，将Arduino的5V电压转化为12V电压。
 
 
+## DC电源插座
+[购买链接](https://detail.tmall.com/item.htm?id=16520506238&spm=a220o.1000855.1998099587.1.7bb62cf1fnMh2e&skuId=3458027624830)
 
+![PowerOutlet](https://raw.githubusercontent.com/wiki/chenxinfeng4/ArControl/images/DC_PowerOutlet.jpg)
+
+说明: 位于PCB主板上，用于接入电源。
