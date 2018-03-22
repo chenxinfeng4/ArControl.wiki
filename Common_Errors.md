@@ -1,7 +1,3 @@
-### **Recorder Error**: Messages are Messy Coded when uploading a task.
-
-Arduino IDE should be configure as "English" language. Open `Arduino IDE > File > Perferences > Editor language`, choose `English (English)`.
-
 ### **Recorder** Error: Crash when uploading a task.
 
 Make sure that you have installed Arduino IDE, the Arduino IDE path is valid. You should renew the path of  Arduino IDE. Open `ArControl Designer > File > Profile > Arduino IDE path`, choose the valid  `arduino_debuger.exe` (for Windows) under the root of  Arduino IDE path.
