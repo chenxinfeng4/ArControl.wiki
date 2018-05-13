@@ -13,7 +13,7 @@ The schedule can be decomposed to a form named State Machine (below).
 
 > **A form of State Machine for Light3 task.** Besides, an extra restraint ("max loop = 10 -> Exit Session") is added.
 
-The form can be fulfilled in ArControl Designer as figure below. This demo has been embeded in release version in `ArControl Designer> File > Open in > Light3`.
+The form can be fulfilled in ArControl Designer as figure below. This demo has been embeded in release version in `ArControl Designer> File > Open in > Light3`, but need to be resaved when you use it for the first time.
 
 ![Light3](https://raw.githubusercontent.com/wiki/chenxinfeng4/ArControl/images/choose3_layout.png)
 
