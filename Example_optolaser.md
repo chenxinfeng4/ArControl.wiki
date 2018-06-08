@@ -2,7 +2,7 @@
 
 The laser pattern in optogenetic is regularly customized among 5–30 Hz frequency and 5–10 ms duration. It was feasible that the ArControl could accurately control and/or record these laser events in a behavioral animal.  
 
-For example, we compose a typical laser pattern for optogenetic. The laser firstly blinks as 20Hz-5ms for 1min, then rests for 4~6min and continues for 5 turns (~=30min).
+For example, we compose a typical laser pattern for optogenetic. The laser firstly blinks as 20Hz-5ms for 1min, then rests for 4-6min and continues for 5 turns (approximately 30min).
 
 ![optolaser_task](https://raw.githubusercontent.com/wiki/chenxinfeng4/ArControl/images/optolaser_task.png)
 
