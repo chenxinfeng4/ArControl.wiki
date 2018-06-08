@@ -10,9 +10,10 @@
 
 ## Learn Software
 * Example task
-	* [Light_3 task](https://github.com/chenxinfeng4/ArControl/wiki/Example_Light3)
-	* [Go/No-Go task](https://github.com/chenxinfeng4/ArControl/wiki/Example_Go_NoGo)
-	* [Probabilistic Switching task](https://github.com/chenxinfeng4/ArControl/wiki/Example_2AFPC)
+  * [Light_3 task](https://github.com/chenxinfeng4/ArControl/wiki/Example_Light3)
+  * [Go/No-Go task](https://github.com/chenxinfeng4/ArControl/wiki/Example_Go_NoGo)
+  * [Probabilistic Switching task](https://github.com/chenxinfeng4/ArControl/wiki/Example_2AFPC)
+  * [Optogentic Laser](https://github.com/chenxinfeng4/ArControl/wiki/Example_optolaser)
 * [Design Task](https://github.com/chenxinfeng4/ArControl/wiki/Principle_Task_Design)
 * [Record Levels](https://github.com/chenxinfeng4/ArControl/wiki/Record_Levels)
 * [Data File & Matlab](https://github.com/chenxinfeng4/ArControl/wiki/Data_File_and_Matlab)
