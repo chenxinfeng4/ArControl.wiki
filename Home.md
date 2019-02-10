@@ -23,7 +23,7 @@ ArControl is a Arduino based digital signals control system. A special applicati
 
 ## Contact
 
-Contact me on email chenxinfeng@hust.edu.cn . If you find an issure, open a ticked on it.
+Contact me on email chenxinfeng@pku.edu.cn . If you find an issure, open a ticked on it.
 
 ## Downloads
 
