@@ -18,7 +18,7 @@
 
 ![PrintfPCB](https://raw.githubusercontent.com/wiki/chenxinfeng4/ArControl/images/PrintfPCB.png)
 
-说明: 收到的是“裸板”，元器件需要自己焊接。
+说明: 收到的是“裸板”，元器件需要自己焊接。“从板”是非必须的。
 
 
 
@@ -37,25 +37,6 @@
 ![wire](https://raw.githubusercontent.com/wiki/chenxinfeng4/ArControl/images/Wire.png)
 
 说明:  ArControl的PCB板，外接电器 (输入和输出)。
-
-
-
-## 排线
-[购买链接](https://detail.tmall.com/item.htm?id=542847849062&spm=a1z09.2.0.0.GQOEib&_u=7mpjlcl6010&sku_properties=122216547:20213)
-
-![FlatCable](https://raw.githubusercontent.com/wiki/chenxinfeng4/ArControl/images/FlatCable.png)
-
-说明: 用于PCB主板连接到次板。
-
-
-
-## 牛角座
-[购买链接](https://detail.tmall.com/item.htm?id=42188685372&spm=a1z09.2.0.0.GQOEib&_u=7mpjlcla101)
-
-![HornsSeat](https://raw.githubusercontent.com/wiki/chenxinfeng4/ArControl/images/HornsSeat.png)
-
-说明: 与排线配合，连接PCB主板和从板
-
 
 
 ## 接插件
