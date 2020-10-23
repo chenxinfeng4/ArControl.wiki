@@ -23,7 +23,7 @@ ArControl is a Arduino based digital signals control system. A special applicati
 ## Board
 + Arduino UNO (recommend)
 + Arduino Mega2560 (more RAM)
-
++ Arduino Nano (smaller size)
 ## Contact
 
 Contact me on email chenxinfeng@pku.edu.cn . If you find an issure, open a ticked on it.
