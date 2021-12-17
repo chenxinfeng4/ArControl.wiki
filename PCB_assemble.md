@@ -1,6 +1,34 @@
-## 1. The Finished Product of PCB
+## Compare Board V2 and Board V3
+|   |Board V2|Board V3|
+| ------------ | ------------ | ------------ |
+|Arduino board   |UNO v3 | Nano|
+|Input number|  6 | 6  |
+|Output number| 8 | 8  |
+|Output switchs   |  Yes | Yes  |
+|Input/Output indicators  | Yes | Yes |
+|Working indicator | Yes  | Yes  |
+|Input switchs   | No  | Yes  |
+|Output voltage pulldown   |  No | {{Yes}}<sup>1</sup>|
+|Small size   |  No | {{Yes}}  |
+|Power indicator   | No  | {{Yes}}  |
+|Time accurate   | {{Great}}<sup>2</sup>  | So-so  |
+|Output 12V   | {{Yes}}  | No  |
+|Arduino board burn off   | {{Hard}}<sup>3</sup>   | Easy  |
+|Input/Output hot plug   | {{Yes}}<sup>3</sup>   | No  |
+
+> Note 1: The voltage pulldown is usefull for optogentics laser control.
+>
+> Note 2: The UNO board has a faster clock than the Nano. Be careful that the Uno has deviation ±2sec/1hour, and the Nano is ±5sec/1hour according to different product batch.
+>
+> Note 3: The Nano doesn't have a fuse to protect accidental short circuit. The Nano board is very fragile and easily burn off. Keep some Nano in reserve and NERVER pluging-in/off ANY input/output devices untill power off the Nano board on Board V3.
 
 ---
+## Construct Board V3
+Board V3 is a tiny one with new features.
+
+---
+
+## Construct Board V2
 
 You're recommended to construct  the `ArControl_PCB/mainboard_V2` as below. You can use it to monitor **INs** and control **OUTs**  through the identical **Connecters**. 
 
@@ -14,7 +42,7 @@ The **shopping list** , in `ArControl_ShoppingList`, is directly available in *C
 
 
 
-## 2. Discriminate LEDs and Resistors
+**Discriminate LEDs and Resistors**
 
 ---
 
@@ -25,29 +53,3 @@ Be careful that the prints of LEDs and Resisitors are quite similar.
 > The front view and the back view of PCB. The colored rect-lines are specified for LED or Resistor.
 
 
-
-
-
-## 3. Server Board
-
----
-
-The Server Board, in `ArControl_PCB/serverboard`, is a simple hub that makes long connecting easier. However, since its function has been intergrated into the Main Board, the Server Board is not essential.
-
-![demo3](https://raw.githubusercontent.com/wiki/chenxinfeng4/ArControl/images/demo3.jpg)
-
-> View of Server Board.
-
-
-
-
-
-## 4. Device Connector
-
----
-
-The input and output devices are marked as *IN 1-6* and *OUT 1-8*, where they are identically managed managed through ArControl Software and powered by the **Device Connectors**.
-
-![demo4](https://raw.githubusercontent.com/wiki/chenxinfeng4/ArControl/images/demo4.jpg)
-
-> Structure of Device Connector.
