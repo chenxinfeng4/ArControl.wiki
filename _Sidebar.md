@@ -6,7 +6,8 @@
 
 ## Construct PCB
 * [PCB Assemble](https://github.com/chenxinfeng4/ArControl/wiki/PCB_assemble)
-* [Shopping List](https://github.com/chenxinfeng4/ArControl/wiki/ArControl_shoppinglist)
+* [Shopping List(Board V2)](https://github.com/chenxinfeng4/ArControl/wiki/ArControl_shoppinglistV2)
+* [Shopping List(Board V3)](https://github.com/chenxinfeng4/ArControl/wiki/ArControl_shoppinglistV3)
 
 ## Learn Software
 * Example task
