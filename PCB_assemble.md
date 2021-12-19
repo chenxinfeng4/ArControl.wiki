@@ -26,6 +26,8 @@
 ## Construct Board V3
 Board V3 is a tiny one with new features.
 
+<img src="https://github.com/chenxinfeng4/ArControl/raw/PCB/BoardV3/images/boardv3.jpeg" height="500" width="800"/>
+
 ---
 
 ## Construct Board V2
