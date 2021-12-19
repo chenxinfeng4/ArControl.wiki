@@ -6,6 +6,10 @@ ArControl is a Arduino based digital signals control system. A special applicati
 
 ![Figure1](https://raw.githubusercontent.com/wiki/chenxinfeng4/ArControl/images/Figure1.jpg)
 
+The new board -- Board V3
+
+<img src="https://github.com/chenxinfeng4/ArControl/raw/PCB/BoardV3/images/boardv3.jpeg" height="300" width="500"/>
+
 ![Figure2](https://raw.githubusercontent.com/wiki/chenxinfeng4/ArControl/images/Figure1_2.jpg)
 
 - [x] Easy to use – behavior task can be decomposed by the straightforward State Notation concept, and designed via a friendly GUI **without need to master script language**.
