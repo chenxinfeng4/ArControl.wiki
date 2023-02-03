@@ -20,6 +20,9 @@
 * [Data File & Matlab](https://github.com/chenxinfeng4/ArControl/wiki/Data_File_and_Matlab)
 * [Skills](https://github.com/chenxinfeng4/ArControl/wiki/Skills)
 
+## Synchronize
+* [Hareware or python](https://github.com/chenxinfeng4/ArControl/wiki/Sync_hardware_software).
+
 ## Verification
 
 * [Technical Performance](https://github.com/chenxinfeng4/ArControl/wiki/Technique_Verify)
