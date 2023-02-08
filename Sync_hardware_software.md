@@ -1,33 +1,21 @@
-# ArControl Guidence - Synchronize API (2022-12-27)
+# ArControl Guidence - Synchronize API (2023-2-8)
 
 ![logo1](https://raw.githubusercontent.com/wiki/chenxinfeng4/ArControl/images/logo1.jpg)
-
-+ Author: Xinfeng Chen (陈昕枫)
-+ Email  : chenxinfeng@hust.edu.cn
-+ Copyright (C) 2022, Huazhong University of Science and Technology.  GNU LGPL v2.1.
-+ Source-code download: https://github.com/chenxinfeng4/ArControl
-+ Binary-release download: https://github.com/chenxinfeng4/ArControl/releases
-+ PCB drafts download:  https://github.com/chenxinfeng4/ArControl/releases
-+ **Documents (Wiki)**: https://github.com/chenxinfeng4/ArControl/wiki
-
-
-Cite This
-
-+ **Chen, X.**, and Li, H. (2017). [ArControl: An Arduino-Based Comprehensive Behavioral Platform with Real-Time Performance.](https://www.frontiersin.org/articles/10.3389/fnbeh.2017.00244/full) Front. Behav. Neurosci. 11, 244. doi: 10.3389/fnbeh.2017.00244.
-
-
-Reference Codes
-
-+ QFirmata: https://github.com/firmata/protocol
-+ SCPP_ASSERT from Vladimir Kushnir
 
 
 
 ## How to synchronize with other DAQ by hardware trigger?
 A task is commonly triggered by `ArControl Recorder > START` button. However, the task can triggered from other style.  Open `ArControl Designer > File > Profile > "Start" Model`. There are `immediately`, `Trigger by Hardware (pin_11_HIGH)`, `Trigger by: Software (serial communicate)`, `Trigger by: Software or Hardware`.
 
-## How to synchronize by other software trigger / python api / socket?
+
+
+## How to synchronize by other software trigger / python api / bash / socket?
+![socket](https://raw.githubusercontent.com/wiki/chenxinfeng4/ArControl/images/Recorder_socket.jpg)
+
+
+
 Use python `socket` to start/stop ArControl Recorder as like click the `"START"` button.
+
 1. Open the `ArControl Recorder > Menu > Tool > Socket`.
 2. Record the `ArControl RecorderMenu > Tool > Socket > PORT`, etc 20171.
 3. Run the code `python ARCONTROL_DIR/pytools/testsocket.py`.
@@ -57,3 +45,21 @@ for send_data in cmds:
     time.sleep(5)
 
 ```
+
+4. Or you can run the code in `linux->bash` or `windows->wsl`
+
+```bash
+$nc -q 1 localhost 20171 < <(echo "query_record")
+$nc -q 1 localhost 20171 < <(echo "start_record")
+$nc -q 1 localhost 20171 < <(echo "stop_record")
+```
+
+Or you can run the code in `windows->cmd`
+```cmd
+C:\>telnet localhost 20171
+Microsoft Telnet> sen query_record
+Microsoft Telnet> sen start_record
+Microsoft Telnet> sen stop_record
+```
+
+   
