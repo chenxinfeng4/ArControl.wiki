@@ -10,7 +10,7 @@ The schedule can be decomposed to a form named State Machine (below).
 
 ![optolaser_form](https://raw.githubusercontent.com/wiki/chenxinfeng4/ArControl/images/optolaser_form.png)
 
-The form can be fulfilled in ArControl Designer as figure below. This demo has been embeded in release version in `ArControl Designer> File > Open in > OptoLaser`, but need s to be resaved when you use it for the first time.
+The form can be fulfilled in ArControl Designer as figure below. This demo has been imbedded in release version in `ArControl Designer> File > Open in > OptoLaser`, but need s to be resaved when you use it for the first time.
 
 ![optolaser_form](https://raw.githubusercontent.com/wiki/chenxinfeng4/ArControl/images/optolaser_layout.png)
 
@@ -20,11 +20,6 @@ The form can be fulfilled in ArControl Designer as figure below. This demo has b
 
 This demo program has limitations from the using of "BLINK" (laser blink) function.
 
-1. The  "BLINK" function will err after approximately **70 minutes**. Make sure your whole laser task is with 70 minutes.
+The output pulse will have +- 1ms discrepancy. For example set the `20Hz&5ms`, you will get `20Hz&4~6ms`. Other function like KEEPON has also +- 1ms discrepancy.
 
-2. The  "BLINK" function conflicts with ArControl-Level-3 (it loses the monitoring of inputs when BLINK).
-
-
-Because BLINK function ultimized the **micros()** from Arduino to insure its < 50μs accurency.
-
-> The function, **micros()**, returns the number of microseconds since the Arduino board began running  the current program. This number will overflow (go back to zero), after approximately **70 minutes**. 
+> New in `ArControl V0.4.1` has rewritten the BLINK function to the millis() timer based. You can use the BLINK simply like TURN and KEEPON. The BLINK can run days.
